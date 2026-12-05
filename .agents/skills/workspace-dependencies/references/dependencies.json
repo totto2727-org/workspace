@@ -2492,7 +2492,7 @@
           "file": "package.json",
           "kind": "npm",
           "artifact": "@totto2727/oxlint",
-          "reference": "^0.2.0",
+          "reference": "^0.5.0",
           "mode": "pin",
           "scope": "devDependencies"
         }
