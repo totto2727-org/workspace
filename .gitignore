@@ -38,6 +38,7 @@
 /template/rust-simple/
 /template/haskell-simple/
 /toolchain/moonbit-overlay/
+/toolchain/alchemy-workerd/
 /package/workgraph/
 
 # Local linked worktrees

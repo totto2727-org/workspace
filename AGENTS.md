@@ -15,7 +15,8 @@ Follow the child repository's `AGENTS.md` and run its checks, commits, and relea
 
 ## Experiments
 
-- [Alchemy and workerd cluster](experiments/workerd-alchemy-cluster/README.md): Start a two-node workerd cluster backed by RustFS, publish Workers through Alchemy, and verify the cluster with a Durable Object and oxlint-docs.
+- [Original Alchemy and workerd cluster experiment](experiments/workerd-alchemy-cluster/README.md): Initial verification with a Durable Object and oxlint-docs.
+  The independent `alchemy-workerd` repository continues the experiment.
 
 ## Skills
 
@@ -74,6 +75,7 @@ Write workspace-owned skills, their references, and user-facing script output in
 | template-rust-simple | https://github.com/totto2727-org/template-rust-simple.git | `template/rust-simple/` |
 | template-haskell-simple | https://github.com/totto2727-org/template-haskell-simple.git | `template/haskell-simple/` |
 | moonbit-overlay | https://github.com/totto2727-org/moonbit-overlay.git | `toolchain/moonbit-overlay/` |
+| alchemy-workerd | https://github.com/totto2727-org/alchemy-workerd.git | `toolchain/alchemy-workerd/` |
 
 ## Setup
 
