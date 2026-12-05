@@ -70,6 +70,7 @@ Write workspace-owned skills, their references, and user-facing script output in
 | template-rust-simple | https://github.com/totto2727-org/template-rust-simple.git | `template/rust-simple/` |
 | template-haskell-simple | https://github.com/totto2727-org/template-haskell-simple.git | `template/haskell-simple/` |
 | moonbit-overlay | https://github.com/totto2727-org/moonbit-overlay.git | `toolchain/moonbit-overlay/` |
+| alchemy-workerd | https://github.com/totto2727-org/alchemy-workerd.git | `toolchain/alchemy-workerd/` |
 
 ## Setup
 

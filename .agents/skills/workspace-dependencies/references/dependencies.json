@@ -22,6 +22,11 @@
       "github": "totto2727-org/agent-sdk",
       "status": "mapped"
     },
+    "alchemy-workerd": {
+      "path": "toolchain/alchemy-workerd",
+      "github": "totto2727-org/alchemy-workerd",
+      "status": "mapped"
+    },
     "atlas-to-kysely": {
       "path": "app/atlas-to-kysely",
       "github": "totto2727-org/atlas-to-kysely",
