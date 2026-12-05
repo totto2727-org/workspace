@@ -13,6 +13,10 @@ This repository coordinates independent Git repositories. Each repository keeps 
 
 Follow the child repository's `AGENTS.md` and run its checks, commits, and release steps in its own repository. For a change that spans multiple repositories, validate and commit each repository separately.
 
+## Experiments
+
+- [Alchemy and workerd cluster](experiments/workerd-alchemy-cluster/README.md): Start a two-node workerd cluster backed by RustFS, publish Workers through Alchemy, and verify the cluster with a Durable Object and oxlint-docs.
+
 ## Skills
 
 Write workspace-owned skills, their references, and user-facing script output in English.
