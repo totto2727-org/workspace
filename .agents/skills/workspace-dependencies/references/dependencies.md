@@ -2,7 +2,7 @@
 
 [dependencies.json](dependencies.json) contains the source evidence. Follow the [maintenance procedure](maintenance.md) to regenerate this diagram and table with the MoonBit script.
 
-47 repositories, 80 dependency pairs. Arrows point from the provider to the consumer. Solid arrows show pinned references that may need an update. Dotted arrows show relationships to verify or review.
+48 repositories, 83 dependency pairs. Arrows point from the provider to the consumer. Solid arrows show pinned references that may need an update. Dotted arrows show relationships to verify or review.
 
 ## Package, tool, and operational relationships
 
@@ -22,30 +22,32 @@ flowchart LR
     n13["effront"] --> n28["oxlint-docs"]
     n13["effront"] --> n23["projektor"]
     n17["flowdeck"] --> n4["nix"]
-    n39["gitignore-patterns"] --> n42["cloudflare-os-starter"]
-    n39["gitignore-patterns"] --> n30["decision-kit"]
-    n39["gitignore-patterns"] --> n1["e2e"]
-    n39["gitignore-patterns"] --> n27["effect-http"]
-    n39["gitignore-patterns"] --> n37["effect-identify"]
-    n39["gitignore-patterns"] --> n13["effront"]
-    n39["gitignore-patterns"] --> n26["glossshift"]
-    n39["gitignore-patterns"] --> n8["infra"]
-    n39["gitignore-patterns"] --> n18["monorepo"]
-    n39["gitignore-patterns"] --> n22["nix-cache"]
-    n39["gitignore-patterns"] --> n11["oxlint"]
-    n39["gitignore-patterns"] --> n28["oxlint-docs"]
-    n39["gitignore-patterns"] --> n23["projektor"]
-    n39["gitignore-patterns"] --> n43["template-vite-plus-app"]
-    n39["gitignore-patterns"] --> n44["template-vite-plus-lib"]
+    n40["gitignore-patterns"] --> n43["cloudflare-os-starter"]
+    n40["gitignore-patterns"] --> n30["decision-kit"]
+    n40["gitignore-patterns"] --> n1["e2e"]
+    n40["gitignore-patterns"] --> n27["effect-http"]
+    n40["gitignore-patterns"] --> n37["effect-identify"]
+    n40["gitignore-patterns"] --> n39["effect-ui-plugins"]
+    n40["gitignore-patterns"] --> n13["effront"]
+    n40["gitignore-patterns"] --> n26["glossshift"]
+    n40["gitignore-patterns"] --> n8["infra"]
+    n40["gitignore-patterns"] --> n18["monorepo"]
+    n40["gitignore-patterns"] --> n22["nix-cache"]
+    n40["gitignore-patterns"] --> n11["oxlint"]
+    n40["gitignore-patterns"] --> n28["oxlint-docs"]
+    n40["gitignore-patterns"] --> n23["projektor"]
+    n40["gitignore-patterns"] --> n44["template-vite-plus-app"]
+    n40["gitignore-patterns"] --> n45["template-vite-plus-lib"]
     n26["glossshift"] -.-> n17["flowdeck"]
     n26["glossshift"] --> n4["nix"]
     n3["llm"] --> n24["workgraph"]
     n19["moon-nix"] --> n10["serde"]
-    n19["moon-nix"] --> n46["template-moonbit-simple"]
+    n19["moon-nix"] --> n47["template-moonbit-simple"]
     n34["open-connector"] -.-> n4["nix"]
     n32["opencode-sdk"] --> n20["agent-sdk"]
     n32["opencode-sdk"] --> n24["workgraph"]
     n11["oxlint"] --> n30["decision-kit"]
+    n11["oxlint"] --> n39["effect-ui-plugins"]
     n11["oxlint"] -.-> n28["oxlint-docs"]
     n10["serde"] --> n21["codex-sdk"]
     n10["serde"] --> n32["opencode-sdk"]
@@ -78,6 +80,7 @@ Shared CI dependencies appear only in the table and JSON. If a pair has more tha
 | `gitignore-patterns` | `e2e` | npm: pin | `package.json` |
 | `gitignore-patterns` | `effect-http` | npm: pin | `package.json` |
 | `gitignore-patterns` | `effect-identify` | npm: pin | `package.json` |
+| `gitignore-patterns` | `effect-ui-plugins` | npm: pin | `package.json` |
 | `gitignore-patterns` | `effront` | npm: pin | `package.json`, `app/docs/package.json`, `examples/basic/package.json`, `examples/loading/package.json`, `examples/markdown/package.json`, `packages/create-effront/templates/bun/package.json`, `packages/create-effront/templates/node/package.json`, `packages/create-effront/templates/cloudflare/package.json`, `packages/create-effront/templates/alchemy-cloudflare/package.json` |
 | `gitignore-patterns` | `glossshift` | npm: pin | `package.json` |
 | `gitignore-patterns` | `infra` | npm: pin | `package.json` |
@@ -102,6 +105,7 @@ Shared CI dependencies appear only in the table and JSON. If a pair has more tha
 | `monorepo` | `e2e` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `effect-http` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `effect-identify` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
+| `monorepo` | `effect-ui-plugins` | github-actions: verify | `.github/workflows/ci.yml` |
 | `monorepo` | `effront` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml`, `.github/workflows/deploy-docs.yml` |
 | `monorepo` | `flowdeck` | github-actions: pin, github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/flakehub-publish-rolling.yml` |
 | `monorepo` | `geo` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
@@ -134,6 +138,7 @@ Shared CI dependencies appear only in the table and JSON. If a pair has more tha
 | `opencode-sdk` | `agent-sdk` | mooncakes: pin | `moon.mod` |
 | `opencode-sdk` | `workgraph` | mooncakes: pin | `package/workgraph-opencode-cli/moon.mod` |
 | `oxlint` | `decision-kit` | npm: pin | `package.json` |
+| `oxlint` | `effect-ui-plugins` | npm: pin | `package.json` |
 | `oxlint` | `oxlint-docs` | contract: review | `README.md` |
 | `serde` | `codex-sdk` | mooncakes: pin | `moon.mod` |
 | `serde` | `opencode-sdk` | mooncakes: pin | `moon.mod` |
@@ -185,6 +190,7 @@ Evidence paths are relative to the consumer repository. See the JSON inventory f
 | `atlas-to-kysely` | `app/atlas-to-kysely` | mapped |
 | `effect-identify` | `package/effect-identify` | mapped |
 | `moonbit-overlay` | `toolchain/moonbit-overlay` | mapped |
+| `effect-ui-plugins` | `package/effect-ui-plugins` | mapped |
 | `gitignore-patterns` | `package/gitignore-patterns` | mapped |
 | `template-go-simple` | `template/go-simple` | mapped |
 | `template-rust-simple` | `template/rust-simple` | mapped |

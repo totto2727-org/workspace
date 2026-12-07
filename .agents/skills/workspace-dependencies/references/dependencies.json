@@ -67,6 +67,11 @@
       "github": "totto2727-org/effect-identify",
       "status": "mapped"
     },
+    "effect-ui-plugins": {
+      "path": "package/effect-ui-plugins",
+      "github": "totto2727-org/effect-ui-plugins",
+      "status": "mapped"
+    },
     "effront": {
       "path": "package/effront",
       "github": "totto2727-org/effront",
@@ -687,6 +692,20 @@
     {
       "provider": "gitignore-patterns",
       "consumer": "effect-identify",
+      "evidence": [
+        {
+          "file": "package.json",
+          "kind": "npm",
+          "artifact": "@totto2727/gitignore-patterns",
+          "reference": "^0.1.0",
+          "mode": "pin",
+          "scope": "devDependencies"
+        }
+      ]
+    },
+    {
+      "provider": "gitignore-patterns",
+      "consumer": "effect-ui-plugins",
       "evidence": [
         {
           "file": "package.json",
@@ -1431,6 +1450,28 @@
           "file": ".github/workflows/publish.yml",
           "kind": "github-actions",
           "artifact": ".github/actions/publish-npm",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        }
+      ]
+    },
+    {
+      "provider": "monorepo",
+      "consumer": "effect-ui-plugins",
+      "evidence": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-nix",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        },
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-typescript",
           "reference": "main",
           "mode": "verify",
           "scope": "ci"
@@ -2443,6 +2484,20 @@
           "kind": "npm",
           "artifact": "@totto2727/oxlint",
           "reference": "^0.2.0",
+          "mode": "pin",
+          "scope": "devDependencies"
+        }
+      ]
+    },
+    {
+      "provider": "oxlint",
+      "consumer": "effect-ui-plugins",
+      "evidence": [
+        {
+          "file": "package.json",
+          "kind": "npm",
+          "artifact": "@totto2727/oxlint",
+          "reference": "^0.5.0",
           "mode": "pin",
           "scope": "devDependencies"
         }

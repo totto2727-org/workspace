@@ -68,6 +68,7 @@
 # Effect utility packages
 /package/effect-http/
 /package/effect-identify/
+/package/effect-ui-plugins/
 
 # Oxlint package and documentation application
 /package/oxlint/
