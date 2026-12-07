@@ -2,7 +2,7 @@
 
 [dependencies.json](dependencies.json) contains the source evidence. Follow the [maintenance procedure](maintenance.md) to regenerate this diagram and table with the MoonBit script.
 
-46 repositories, 80 dependency pairs. Arrows point from the provider to the consumer. Solid arrows show pinned references that may need an update. Dotted arrows show relationships to verify or review.
+47 repositories, 80 dependency pairs. Arrows point from the provider to the consumer. Solid arrows show pinned references that may need an update. Dotted arrows show relationships to verify or review.
 
 ## Package, tool, and operational relationships
 
@@ -22,26 +22,26 @@ flowchart LR
     n13["effront"] --> n28["oxlint-docs"]
     n13["effront"] --> n23["projektor"]
     n17["flowdeck"] --> n4["nix"]
-    n38["gitignore-patterns"] --> n41["cloudflare-os-starter"]
-    n38["gitignore-patterns"] --> n30["decision-kit"]
-    n38["gitignore-patterns"] --> n1["e2e"]
-    n38["gitignore-patterns"] --> n27["effect-http"]
-    n38["gitignore-patterns"] --> n36["effect-identify"]
-    n38["gitignore-patterns"] --> n13["effront"]
-    n38["gitignore-patterns"] --> n26["glossshift"]
-    n38["gitignore-patterns"] --> n8["infra"]
-    n38["gitignore-patterns"] --> n18["monorepo"]
-    n38["gitignore-patterns"] --> n22["nix-cache"]
-    n38["gitignore-patterns"] --> n11["oxlint"]
-    n38["gitignore-patterns"] --> n28["oxlint-docs"]
-    n38["gitignore-patterns"] --> n23["projektor"]
-    n38["gitignore-patterns"] --> n42["template-vite-plus-app"]
-    n38["gitignore-patterns"] --> n43["template-vite-plus-lib"]
+    n39["gitignore-patterns"] --> n42["cloudflare-os-starter"]
+    n39["gitignore-patterns"] --> n30["decision-kit"]
+    n39["gitignore-patterns"] --> n1["e2e"]
+    n39["gitignore-patterns"] --> n27["effect-http"]
+    n39["gitignore-patterns"] --> n37["effect-identify"]
+    n39["gitignore-patterns"] --> n13["effront"]
+    n39["gitignore-patterns"] --> n26["glossshift"]
+    n39["gitignore-patterns"] --> n8["infra"]
+    n39["gitignore-patterns"] --> n18["monorepo"]
+    n39["gitignore-patterns"] --> n22["nix-cache"]
+    n39["gitignore-patterns"] --> n11["oxlint"]
+    n39["gitignore-patterns"] --> n28["oxlint-docs"]
+    n39["gitignore-patterns"] --> n23["projektor"]
+    n39["gitignore-patterns"] --> n43["template-vite-plus-app"]
+    n39["gitignore-patterns"] --> n44["template-vite-plus-lib"]
     n26["glossshift"] -.-> n17["flowdeck"]
     n26["glossshift"] --> n4["nix"]
     n3["llm"] --> n24["workgraph"]
     n19["moon-nix"] --> n10["serde"]
-    n19["moon-nix"] --> n45["template-moonbit-simple"]
+    n19["moon-nix"] --> n46["template-moonbit-simple"]
     n34["open-connector"] -.-> n4["nix"]
     n32["opencode-sdk"] --> n20["agent-sdk"]
     n32["opencode-sdk"] --> n24["workgraph"]
@@ -181,6 +181,7 @@ Evidence paths are relative to the consumer repository. See the JSON inventory f
 | `opencode-sdk` | `package/agent-sdk/opencode-sdk` | mapped |
 | `agent-core-sdk` | `package/agent-sdk/agent-core-sdk` | mapped |
 | `open-connector` | `fork/app/open-connector` | mapped |
+| `alchemy-workerd` | `toolchain/alchemy-workerd` | mapped |
 | `atlas-to-kysely` | `app/atlas-to-kysely` | mapped |
 | `effect-identify` | `package/effect-identify` | mapped |
 | `moonbit-overlay` | `toolchain/moonbit-overlay` | mapped |
