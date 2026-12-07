@@ -8,6 +8,7 @@
 /package/agent-sdk/codex-sdk/
 /package/agent-sdk/opencode-sdk/
 /app/atlas-to-kysely/
+/app/auth-proxy/
 /app/c-plugin/
 /fork/app/cloudflare-os-starter/
 /app/flowdeck/
