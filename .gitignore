@@ -8,6 +8,7 @@
 /package/agent-sdk/codex-sdk/
 /package/agent-sdk/opencode-sdk/
 /app/atlas-to-kysely/
+/app/auth-proxy/
 /app/c-plugin/
 /fork/app/cloudflare-os-starter/
 /app/flowdeck/
@@ -38,6 +39,7 @@
 /template/rust-simple/
 /template/haskell-simple/
 /toolchain/moonbit-overlay/
+/toolchain/alchemy-workerd/
 /package/workgraph/
 
 # Local linked worktrees
