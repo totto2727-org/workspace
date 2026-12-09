@@ -37,6 +37,7 @@ Write workspace-owned skills, their references, and user-facing script output in
 | auth-proxy | https://github.com/totto2727-org/auth-proxy.git | `app/auth-proxy/` |
 | c-plugin | https://github.com/totto2727-org/c-plugin.git | `app/c-plugin/` |
 | cloudflare-os-starter | https://github.com/totto2727-org/cloudflare-os-starter.git | `fork/app/cloudflare-os-starter/` |
+| fatedb | https://github.com/totto2727-org/fatedb.git | `app/fatedb/` |
 | flowdeck | https://github.com/totto2727-org/flowdeck.git | `app/flowdeck/` |
 | glossshift | https://github.com/totto2727-org/glossshift.git | `app/glossshift/` |
 | mdts | https://github.com/totto2727-org/mdts.git | `app/mdts/` |
