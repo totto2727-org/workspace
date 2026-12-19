@@ -36,7 +36,6 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 | opencode-sdk | https://github.com/totto2727-org/opencode-sdk.git | `package/agent-sdk/opencode-sdk/` |
 | atlas-to-kysely | https://github.com/totto2727-org/atlas-to-kysely.git | `app/atlas-to-kysely/` |
 | auth-proxy | https://github.com/totto2727-org/auth-proxy.git | `app/auth-proxy/` |
-| c-plugin | https://github.com/totto2727-org/c-plugin.git | `app/c-plugin/` |
 | cloudflare-os-starter | https://github.com/totto2727-org/cloudflare-os-starter.git | `fork/app/cloudflare-os-starter/` |
 | fatedb | https://github.com/totto2727-org/fatedb.git | `app/fatedb/` |
 | flowdeck | https://github.com/totto2727-org/flowdeck.git | `app/flowdeck/` |
