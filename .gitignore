@@ -9,7 +9,6 @@
 /package/agent-sdk/opencode-sdk/
 /app/atlas-to-kysely/
 /app/auth-proxy/
-/app/c-plugin/
 /fork/app/cloudflare-os-starter/
 /app/fatedb/
 /app/flowdeck/
@@ -39,10 +38,10 @@
 /template/moonbit-simple/
 /template/rust-simple/
 /template/haskell-simple/
-/toolchain/moonbit-overlay/
 /toolchain/alchemy-workerd/
 /toolchain/unkernel-nixos/
 /package/workgraph/
+/package/fsl-testgen-target-tanstack-oracles/
 
 # Local linked worktrees
 /worktree/
