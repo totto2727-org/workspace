@@ -39,10 +39,10 @@
 /template/moonbit-simple/
 /template/rust-simple/
 /template/haskell-simple/
-/toolchain/moonbit-overlay/
 /toolchain/alchemy-workerd/
 /toolchain/unkernel-nixos/
 /package/workgraph/
+/package/fsl-testgen-target-tanstack-oracles/
 
 # Local linked worktrees
 /worktree/
