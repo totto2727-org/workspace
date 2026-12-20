@@ -74,6 +74,7 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 | template-vite-plus-app | https://github.com/totto2727-org/template-vite-plus-app.git | `template/vite-plus-app/` |
 | template-vite-plus-lib | https://github.com/totto2727-org/template-vite-plus-lib.git | `template/vite-plus-lib/` |
 | alchemy-workerd | https://github.com/totto2727-org/alchemy-workerd.git | `toolchain/alchemy-workerd/` |
+| tsukuyomi-benchmarks | https://github.com/totto2727-org/tsukuyomi-benchmarks.git | `toolchain/tsukuyomi-benchmarks/` |
 | tsukuyomi-lang | https://github.com/totto2727-org/tsukuyomi-lang.git | `toolchain/tsukuyomi-lang/` |
 | unkernel-nixos | https://github.com/totto2727-org/unkernel-nixos.git | `toolchain/unkernel-nixos/` |
 
