@@ -81,7 +81,6 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 - Keep repositories under `fork/` close to upstream; prefer upstream implementations, dependencies, and toolchains over workspace-wide preferences.
 - Limit fork changes to required deployment configuration or demonstrated compatibility, security, or operational fixes—no optional refactors or tooling migrations.
 - Keep `origin` on the fork and `upstream` on the original repository; open workspace PRs against `origin`.
-- Document repo-specific fork details and retained differences in each fork's `docs/upstream-differences.md` (not as a progress log), and remove obsolete divergence when syncing upstream.
 - Moving additional repositories into `fork/` requires explicit user approval.
 
 ## Workspace generation scripts
