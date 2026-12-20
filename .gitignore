@@ -39,6 +39,7 @@
 /template/rust-simple/
 /template/haskell-simple/
 /toolchain/alchemy-workerd/
+/toolchain/tsukuyomi-lang/
 /toolchain/unkernel-nixos/
 /package/workgraph/
 /package/fsl-testgen-target-tanstack-oracles/
