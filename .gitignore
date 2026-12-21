@@ -41,6 +41,7 @@
 /toolchain/alchemy-workerd/
 /toolchain/tsukuyomi-benchmarks/
 /toolchain/tsukuyomi-lang/
+/toolchain/tsukuyomi-wasm/
 /toolchain/unkernel-nixos/
 /package/workgraph/
 /package/fsl-testgen-target-tanstack-oracles/
