@@ -55,6 +55,7 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 | e2e | https://github.com/totto2727-org/e2e.git | `package/e2e/` |
 | effect-http | https://github.com/totto2727-org/effect-http.git | `package/effect-http/` |
 | effect-identify | https://github.com/totto2727-org/effect-identify.git | `package/effect-identify/` |
+| effect-reylo | https://github.com/totto2727-org/effect-reylo.git | `package/effect-reylo/` |
 | effect-ui-plugins | https://github.com/totto2727-org/effect-ui-plugins.git | `package/effect-ui-plugins/` |
 | effront | https://github.com/totto2727-org/effront.git | `package/effront/` |
 | fsl-testgen-target-tanstack-oracles | https://github.com/totto2727-org/fsl-testgen-target-tanstack-oracles.git | `package/fsl-testgen-target-tanstack-oracles/` |
