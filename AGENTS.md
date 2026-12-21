@@ -76,6 +76,7 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 | alchemy-workerd | https://github.com/totto2727-org/alchemy-workerd.git | `toolchain/alchemy-workerd/` |
 | tsukuyomi-benchmarks | https://github.com/totto2727-org/tsukuyomi-benchmarks.git | `toolchain/tsukuyomi-benchmarks/` |
 | tsukuyomi-lang | https://github.com/totto2727-org/tsukuyomi-lang.git | `toolchain/tsukuyomi-lang/` |
+| tsukuyomi-wasm | https://github.com/totto2727-org/tsukuyomi-wasm.git | `toolchain/tsukuyomi-wasm/` |
 | unkernel-nixos | https://github.com/totto2727-org/unkernel-nixos.git | `toolchain/unkernel-nixos/` |
 
 ## Upstream-first Fork Policy
