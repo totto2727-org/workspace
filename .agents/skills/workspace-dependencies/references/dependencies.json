@@ -217,6 +217,21 @@
       "github": "totto2727-org/template-vite-plus-lib",
       "status": "mapped"
     },
+    "tsukuyomi-benchmarks": {
+      "path": "toolchain/tsukuyomi-benchmarks",
+      "github": "totto2727-org/tsukuyomi-benchmarks",
+      "status": "mapped"
+    },
+    "tsukuyomi-lang": {
+      "path": "toolchain/tsukuyomi-lang",
+      "github": "totto2727-org/tsukuyomi-lang",
+      "status": "mapped"
+    },
+    "tsukuyomi-wasm": {
+      "path": "toolchain/tsukuyomi-wasm",
+      "github": "totto2727-org/tsukuyomi-wasm",
+      "status": "mapped"
+    },
     "tui.mbt": {
       "path": "fork/package/tui.mbt",
       "github": "totto2727-org/tui.mbt",
@@ -905,6 +920,20 @@
     {
       "provider": "gitignore-patterns",
       "consumer": "template-vite-plus-lib",
+      "evidence": [
+        {
+          "file": "package.json",
+          "kind": "npm",
+          "artifact": "@totto2727/gitignore-patterns",
+          "reference": "^0.1.0",
+          "mode": "pin",
+          "scope": "devDependencies"
+        }
+      ]
+    },
+    {
+      "provider": "gitignore-patterns",
+      "consumer": "tsukuyomi-wasm",
       "evidence": [
         {
           "file": "package.json",
@@ -2269,6 +2298,48 @@
     },
     {
       "provider": "monorepo",
+      "consumer": "tsukuyomi-benchmarks",
+      "evidence": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-nix",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        }
+      ]
+    },
+    {
+      "provider": "monorepo",
+      "consumer": "tsukuyomi-lang",
+      "evidence": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-nix",
+          "reference": "861558b6b4e6d636e67ad5c8827c7bf5f6fd3afe",
+          "mode": "pin",
+          "scope": "ci"
+        }
+      ]
+    },
+    {
+      "provider": "monorepo",
+      "consumer": "tsukuyomi-wasm",
+      "evidence": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-typescript",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        }
+      ]
+    },
+    {
+      "provider": "monorepo",
       "consumer": "workgraph",
       "evidence": [
         {
@@ -2482,6 +2553,20 @@
       ]
     },
     {
+      "provider": "oxlint",
+      "consumer": "tsukuyomi-wasm",
+      "evidence": [
+        {
+          "file": "package.json",
+          "kind": "npm",
+          "artifact": "@totto2727/oxlint",
+          "reference": "^0.14.0",
+          "mode": "pin",
+          "scope": "devDependencies"
+        }
+      ]
+    },
+    {
       "provider": "serde",
       "consumer": "codex-sdk",
       "evidence": [
@@ -2503,6 +2588,67 @@
           "kind": "mooncakes",
           "artifact": "totto2727/serde",
           "reference": "0.1.0",
+          "mode": "pin"
+        }
+      ]
+    },
+    {
+      "provider": "tsukuyomi-lang",
+      "consumer": "tsukuyomi-benchmarks",
+      "evidence": [
+        {
+          "file": "COMPATIBILITY.md",
+          "kind": "contract",
+          "artifact": "compatibility-matrix",
+          "reference": "totto2727-org/tsukuyomi-lang",
+          "mode": "review"
+        },
+        {
+          "file": "runner/tky.mod",
+          "kind": "contract",
+          "artifact": "tky-toolchain",
+          "reference": "module \"tky_bench\"",
+          "mode": "review"
+        }
+      ]
+    },
+    {
+      "provider": "tsukuyomi-lang",
+      "consumer": "tsukuyomi-wasm",
+      "evidence": [
+        {
+          "file": "public/manifest.json",
+          "kind": "contract",
+          "artifact": "tky-wasm-seed-provenance",
+          "reference": "totto2727-org/tsukuyomi-lang@9f7604ec2becd96568228b766e70cbef6fdfeb21",
+          "mode": "review"
+        },
+        {
+          "file": "src/http-constants.ts",
+          "kind": "contract",
+          "artifact": "tky-wasm-seed-provenance",
+          "reference": "totto2727-org/tsukuyomi-lang",
+          "mode": "review"
+        }
+      ]
+    },
+    {
+      "provider": "tsukuyomi-wasm",
+      "consumer": "tsukuyomi-lang",
+      "evidence": [
+        {
+          "file": "toolchain/package.nix",
+          "kind": "nix",
+          "artifact": "seedWasm",
+          "reference": {
+            "version": "0.6.0-prelude.9f7604ec2bec",
+            "urls": [
+              "https://tsukuyomi-wasm.totto2727.dev/v/0.6.0-prelude.9f7604ec2bec/tky.wasm.zst",
+              "https://raw.githubusercontent.com/totto2727-org/tsukuyomi-wasm/df881a53668d7d9a43ee2d339ae5677d0cdc8570/public/v/0.6.0-prelude.9f7604ec2bec/tky.wasm.zst"
+            ],
+            "rev": "df881a53668d7d9a43ee2d339ae5677d0cdc8570",
+            "hash": "sha256-5a//pgu8FHuAw3jeWYlhdRW2+zgf05CngIBH6AcHm+8="
+          },
           "mode": "pin"
         }
       ]
@@ -2776,6 +2922,36 @@
           "type": "github"
         },
         "rev": "654060dff5fc865113bfc98cdd08b955f94b9535"
+      },
+      "mode": "pin"
+    },
+    {
+      "consumer": "tsukuyomi-lang",
+      "file": "nix/packages/ael.nix",
+      "kind": "nix",
+      "artifact": "ael",
+      "reference": {
+        "source": {
+          "owner": "totto2727-org",
+          "repo": "ael",
+          "type": "github"
+        },
+        "rev": "10cfab29b5205755a65902305bdf5f796fd5d5ac"
+      },
+      "mode": "pin"
+    },
+    {
+      "consumer": "tsukuyomi-lang",
+      "file": "toolchain/std/sandbox_vm/sandbox_vm.tky",
+      "kind": "nix",
+      "artifact": "unkernel-nixos",
+      "reference": {
+        "source": {
+          "owner": "totto2727-org",
+          "repo": "unkernel-nixos",
+          "type": "github"
+        },
+        "rev": "a42037596628c8487d413bf12d46b7b68cbb2034"
       },
       "mode": "pin"
     },
