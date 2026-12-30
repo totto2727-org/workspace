@@ -50,8 +50,8 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 | syntree.mbt | https://github.com/totto2727-org/syntree.mbt.git | `fork/package/syntree.mbt/` |
 | tui.mbt | https://github.com/totto2727-org/tui.mbt.git | `fork/package/tui.mbt/` |
 | admiral | https://github.com/totto2727-org/admiral.git | `package/admiral/` |
+| caseyard | https://github.com/totto2727-org/caseyard.git | `package/caseyard/` |
 | decision-kit | https://github.com/totto2727-org/decision-kit.git | `package/decision-kit/` |
-| e2e | https://github.com/totto2727-org/e2e.git | `package/e2e/` |
 | effect-http | https://github.com/totto2727-org/effect-http.git | `package/effect-http/` |
 | effect-identify | https://github.com/totto2727-org/effect-identify.git | `package/effect-identify/` |
 | effect-reylo | https://github.com/totto2727-org/effect-reylo.git | `package/effect-reylo/` |

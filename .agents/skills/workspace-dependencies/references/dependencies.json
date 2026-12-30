@@ -37,6 +37,11 @@
       "github": "totto2727-org/c-plugin",
       "status": "mapped"
     },
+    "caseyard": {
+      "path": "package/caseyard",
+      "github": "totto2727-org/caseyard",
+      "status": "mapped"
+    },
     "cloudflare-os-starter": {
       "path": "fork/app/cloudflare-os-starter",
       "github": "totto2727-org/cloudflare-os-starter",
@@ -50,11 +55,6 @@
     "decision-kit": {
       "path": "package/decision-kit",
       "github": "totto2727-org/decision-kit",
-      "status": "mapped"
-    },
-    "e2e": {
-      "path": "package/e2e",
-      "github": "totto2727-org/e2e",
       "status": "mapped"
     },
     "effect-http": {
@@ -487,6 +487,19 @@
       ]
     },
     {
+      "provider": "caseyard",
+      "consumer": "c-plugin",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "kind": "contract",
+          "artifact": "e2e-contract",
+          "reference": "totto2727-org/e2e",
+          "mode": "review"
+        }
+      ]
+    },
+    {
       "provider": "codex-sdk",
       "consumer": "agent-sdk",
       "evidence": [
@@ -509,19 +522,6 @@
           "artifact": "totto2727/codex-sdk",
           "reference": "0.4.2",
           "mode": "pin"
-        }
-      ]
-    },
-    {
-      "provider": "e2e",
-      "consumer": "c-plugin",
-      "evidence": [
-        {
-          "file": "AGENTS.md",
-          "kind": "contract",
-          "artifact": "e2e-contract",
-          "reference": "totto2727-org/e2e",
-          "mode": "review"
         }
       ]
     },
@@ -630,6 +630,20 @@
     },
     {
       "provider": "gitignore-patterns",
+      "consumer": "caseyard",
+      "evidence": [
+        {
+          "file": "package.json",
+          "kind": "npm",
+          "artifact": "@totto2727/gitignore-patterns",
+          "reference": "^0.1.0",
+          "mode": "pin",
+          "scope": "devDependencies"
+        }
+      ]
+    },
+    {
+      "provider": "gitignore-patterns",
       "consumer": "cloudflare-os-starter",
       "evidence": [
         {
@@ -645,20 +659,6 @@
     {
       "provider": "gitignore-patterns",
       "consumer": "decision-kit",
-      "evidence": [
-        {
-          "file": "package.json",
-          "kind": "npm",
-          "artifact": "@totto2727/gitignore-patterns",
-          "reference": "^0.1.0",
-          "mode": "pin",
-          "scope": "devDependencies"
-        }
-      ]
-    },
-    {
-      "provider": "gitignore-patterns",
-      "consumer": "e2e",
       "evidence": [
         {
           "file": "package.json",
@@ -1183,6 +1183,68 @@
     },
     {
       "provider": "monorepo",
+      "consumer": "caseyard",
+      "evidence": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-nix",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        },
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-typescript",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        },
+        {
+          "file": ".github/workflows/ci.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-haskell",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        },
+        {
+          "file": ".github/workflows/publish.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-nix",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        },
+        {
+          "file": ".github/workflows/publish.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/setup-typescript",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        },
+        {
+          "file": ".github/workflows/publish.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/publish-npm",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        },
+        {
+          "file": ".github/workflows/publish.yml",
+          "kind": "github-actions",
+          "artifact": ".github/actions/publish-crate",
+          "reference": "main",
+          "mode": "verify",
+          "scope": "ci"
+        }
+      ]
+    },
+    {
+      "provider": "monorepo",
       "consumer": "codex-sdk",
       "evidence": [
         {
@@ -1291,68 +1353,6 @@
           "file": ".github/workflows/publish.yml",
           "kind": "github-actions",
           "artifact": ".github/actions/publish-moonbit",
-          "reference": "main",
-          "mode": "verify",
-          "scope": "ci"
-        }
-      ]
-    },
-    {
-      "provider": "monorepo",
-      "consumer": "e2e",
-      "evidence": [
-        {
-          "file": ".github/workflows/ci.yml",
-          "kind": "github-actions",
-          "artifact": ".github/actions/setup-nix",
-          "reference": "main",
-          "mode": "verify",
-          "scope": "ci"
-        },
-        {
-          "file": ".github/workflows/ci.yml",
-          "kind": "github-actions",
-          "artifact": ".github/actions/setup-typescript",
-          "reference": "main",
-          "mode": "verify",
-          "scope": "ci"
-        },
-        {
-          "file": ".github/workflows/ci.yml",
-          "kind": "github-actions",
-          "artifact": ".github/actions/setup-haskell",
-          "reference": "main",
-          "mode": "verify",
-          "scope": "ci"
-        },
-        {
-          "file": ".github/workflows/publish.yml",
-          "kind": "github-actions",
-          "artifact": ".github/actions/setup-nix",
-          "reference": "main",
-          "mode": "verify",
-          "scope": "ci"
-        },
-        {
-          "file": ".github/workflows/publish.yml",
-          "kind": "github-actions",
-          "artifact": ".github/actions/setup-typescript",
-          "reference": "main",
-          "mode": "verify",
-          "scope": "ci"
-        },
-        {
-          "file": ".github/workflows/publish.yml",
-          "kind": "github-actions",
-          "artifact": ".github/actions/publish-npm",
-          "reference": "main",
-          "mode": "verify",
-          "scope": "ci"
-        },
-        {
-          "file": ".github/workflows/publish.yml",
-          "kind": "github-actions",
-          "artifact": ".github/actions/publish-crate",
           "reference": "main",
           "mode": "verify",
           "scope": "ci"
