@@ -157,11 +157,6 @@
       "github": "totto2727-org/nix-cache",
       "status": "mapped"
     },
-    "open-connector": {
-      "path": "fork/app/open-connector",
-      "github": "totto2727-org/open-connector",
-      "status": "mapped"
-    },
     "opencode-sdk": {
       "path": "package/agent-sdk/opencode-sdk",
       "github": "totto2727-org/opencode-sdk",
@@ -2469,19 +2464,6 @@
             "rev": "3ef17d82ff89135188c8f40f3420bd9f2e923835"
           },
           "mode": "pin"
-        }
-      ]
-    },
-    {
-      "provider": "open-connector",
-      "consumer": "nix",
-      "evidence": [
-        {
-          "file": "share/packages-scripts.nix",
-          "kind": "contract",
-          "artifact": "connector-endpoint",
-          "reference": "open-connector/url",
-          "mode": "review"
         }
       ]
     },
