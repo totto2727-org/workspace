@@ -8,49 +8,49 @@
 
 ```mermaid
 flowchart LR
-    n12["admiral"] --> n16["c-plugin"]
-    n12["admiral"] --> n14["mbtlint"]
-    n12["admiral"] --> n10["serde"]
-    n12["admiral"] --> n25["workspace"]
-    n7["agent"] --> n25["workspace"]
+    n11["admiral"] --> n15["c-plugin"]
+    n11["admiral"] --> n13["mbtlint"]
+    n11["admiral"] --> n9["serde"]
+    n11["admiral"] --> n25["workspace"]
+    n6["agent"] --> n25["workspace"]
     n33["agent-core-sdk"] --> n21["codex-sdk"]
     n33["agent-core-sdk"] --> n32["opencode-sdk"]
     n20["agent-sdk"] --> n24["workgraph"]
+    n16["caseyard"] -.-> n15["c-plugin"]
     n21["codex-sdk"] --> n20["agent-sdk"]
     n21["codex-sdk"] --> n24["workgraph"]
-    n1["e2e"] -.-> n16["c-plugin"]
-    n13["effront"] --> n28["oxlint-docs"]
-    n13["effront"] --> n23["projektor"]
-    n17["flowdeck"] --> n4["nix"]
+    n12["effront"] --> n28["oxlint-docs"]
+    n12["effront"] --> n23["projektor"]
+    n17["flowdeck"] --> n3["nix"]
+    n40["gitignore-patterns"] --> n16["caseyard"]
     n40["gitignore-patterns"] --> n43["cloudflare-os-starter"]
     n40["gitignore-patterns"] --> n30["decision-kit"]
-    n40["gitignore-patterns"] --> n1["e2e"]
     n40["gitignore-patterns"] --> n27["effect-http"]
     n40["gitignore-patterns"] --> n37["effect-identify"]
     n40["gitignore-patterns"] --> n39["effect-ui-plugins"]
-    n40["gitignore-patterns"] --> n13["effront"]
+    n40["gitignore-patterns"] --> n12["effront"]
     n40["gitignore-patterns"] --> n26["glossshift"]
-    n40["gitignore-patterns"] --> n8["infra"]
+    n40["gitignore-patterns"] --> n7["infra"]
     n40["gitignore-patterns"] --> n18["monorepo"]
     n40["gitignore-patterns"] --> n22["nix-cache"]
-    n40["gitignore-patterns"] --> n11["oxlint"]
+    n40["gitignore-patterns"] --> n10["oxlint"]
     n40["gitignore-patterns"] --> n28["oxlint-docs"]
     n40["gitignore-patterns"] --> n23["projektor"]
     n40["gitignore-patterns"] --> n44["template-vite-plus-app"]
     n40["gitignore-patterns"] --> n45["template-vite-plus-lib"]
     n26["glossshift"] -.-> n17["flowdeck"]
-    n26["glossshift"] --> n4["nix"]
-    n3["llm"] --> n24["workgraph"]
-    n19["moon-nix"] --> n10["serde"]
+    n26["glossshift"] --> n3["nix"]
+    n2["llm"] --> n24["workgraph"]
+    n19["moon-nix"] --> n9["serde"]
     n19["moon-nix"] --> n47["template-moonbit-simple"]
-    n34["open-connector"] -.-> n4["nix"]
+    n34["open-connector"] -.-> n3["nix"]
     n32["opencode-sdk"] --> n20["agent-sdk"]
     n32["opencode-sdk"] --> n24["workgraph"]
-    n11["oxlint"] --> n30["decision-kit"]
-    n11["oxlint"] --> n39["effect-ui-plugins"]
-    n11["oxlint"] -.-> n28["oxlint-docs"]
-    n10["serde"] --> n21["codex-sdk"]
-    n10["serde"] --> n32["opencode-sdk"]
+    n10["oxlint"] --> n30["decision-kit"]
+    n10["oxlint"] --> n39["effect-ui-plugins"]
+    n10["oxlint"] -.-> n28["oxlint-docs"]
+    n9["serde"] --> n21["codex-sdk"]
+    n9["serde"] --> n32["opencode-sdk"]
     n0["x"] --> n21["codex-sdk"]
     n0["x"] --> n24["workgraph"]
 ```
@@ -69,15 +69,15 @@ Shared CI dependencies appear only in the table and JSON. If a pair has more tha
 | `agent-core-sdk` | `codex-sdk` | mooncakes: pin | `moon.mod` |
 | `agent-core-sdk` | `opencode-sdk` | mooncakes: pin | `moon.mod` |
 | `agent-sdk` | `workgraph` | mooncakes: pin | `package/workgraph-agent-cli/moon.mod`, `package/workgraph-codex-cli/moon.mod`, `package/workgraph-opencode-cli/moon.mod` |
+| `caseyard` | `c-plugin` | contract: review | `AGENTS.md` |
 | `codex-sdk` | `agent-sdk` | mooncakes: pin | `moon.mod` |
 | `codex-sdk` | `workgraph` | mooncakes: pin | `package/workgraph-codex-cli/moon.mod` |
-| `e2e` | `c-plugin` | contract: review | `AGENTS.md` |
 | `effront` | `oxlint-docs` | npm: pin | `package.json` |
 | `effront` | `projektor` | npm: pin | `package.json` |
 | `flowdeck` | `nix` | nix: pin | `share/my/flake.lock` |
+| `gitignore-patterns` | `caseyard` | npm: pin | `package.json` |
 | `gitignore-patterns` | `cloudflare-os-starter` | npm: pin | `package.json` |
 | `gitignore-patterns` | `decision-kit` | npm: pin | `package.json` |
-| `gitignore-patterns` | `e2e` | npm: pin | `package.json` |
 | `gitignore-patterns` | `effect-http` | npm: pin | `package.json` |
 | `gitignore-patterns` | `effect-identify` | npm: pin | `package.json` |
 | `gitignore-patterns` | `effect-ui-plugins` | npm: pin | `package.json` |
@@ -100,9 +100,9 @@ Shared CI dependencies appear only in the table and JSON. If a pair has more tha
 | `monorepo` | `agent-sdk` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `atlas-to-kysely` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/flakehub-publish-rolling.yml` |
 | `monorepo` | `c-plugin` | github-actions: verify | `.github/workflows/ci.yml` |
+| `monorepo` | `caseyard` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `codex-sdk` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `decision-kit` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
-| `monorepo` | `e2e` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `effect-http` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `effect-identify` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `effect-ui-plugins` | github-actions: verify | `.github/workflows/ci.yml` |
@@ -152,7 +152,6 @@ Evidence paths are relative to the consumer repository. See the JSON inventory f
 | ID | Workspace path | Status |
 | --- | --- | --- |
 | `x` | `package/x` | mapped |
-| `e2e` | `package/e2e` | mapped |
 | `geo` | `package/geo` | mapped |
 | `llm` | `fork/package/llm` | mapped |
 | `nix` | `nix` | mapped |
@@ -168,6 +167,7 @@ Evidence paths are relative to the consumer repository. See the JSON inventory f
 | `mbtlint` | `package/mbtlint` | mapped |
 | `tui.mbt` | `fork/package/tui.mbt` | mapped |
 | `c-plugin` | `app/c-plugin` | mapped |
+| `caseyard` | `package/caseyard` | mapped |
 | `flowdeck` | `app/flowdeck` | mapped |
 | `monorepo` | `monorepo` | mapped |
 | `moon-nix` | `fork/package/moon-nix` | mapped |
