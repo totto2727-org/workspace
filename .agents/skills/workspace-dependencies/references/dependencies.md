@@ -123,7 +123,6 @@ Shared CI dependencies appear only in the table and JSON. If a pair has more tha
 | `monorepo` | `oxlint` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `monorepo` | `oxlint-docs` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/deploy-docs.yml` |
 | `monorepo` | `projektor` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/deploy.yml` |
-| `monorepo` | `reylo` | github-actions: verify | `.github/workflows/publish.yml` |
 | `monorepo` | `template-go-simple` | github-actions: verify | `.github/workflows/ci.yml` |
 | `monorepo` | `template-haskell-simple` | github-actions: verify | `.github/workflows/ci.yml` |
 | `monorepo` | `template-moonbit-simple` | github-actions: verify | `.github/workflows/ci.yml` |
@@ -160,7 +159,6 @@ Evidence paths are relative to the consumer repository. See the JSON inventory f
 | `mdts` | `app/mdts` | mapped |
 | `agent` | `agent` | mapped |
 | `infra` | `infra` | mapped |
-| `reylo` | `fork/package/reylo` | mapped |
 | `serde` | `package/serde` | mapped |
 | `oxlint` | `package/oxlint` | mapped |
 | `admiral` | `package/admiral` | mapped |

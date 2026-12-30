@@ -47,7 +47,6 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 | projektor | https://github.com/totto2727-org/projektor.git | `app/projektor/` |
 | llm | https://github.com/totto2727-org/llm.git | `fork/package/llm/` |
 | moon-nix | https://github.com/totto2727-org/moon-nix.git | `fork/package/moon-nix/` |
-| reylo | https://github.com/totto2727-org/reylo.git | `fork/package/reylo/` |
 | syntree.mbt | https://github.com/totto2727-org/syntree.mbt.git | `fork/package/syntree.mbt/` |
 | tui.mbt | https://github.com/totto2727-org/tui.mbt.git | `fork/package/tui.mbt/` |
 | admiral | https://github.com/totto2727-org/admiral.git | `package/admiral/` |
