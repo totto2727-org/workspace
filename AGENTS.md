@@ -42,7 +42,6 @@ Clone `https://github.com/totto2727-org/workspace.git`, then use [workspace-repo
 | glossshift | https://github.com/totto2727-org/glossshift.git | `app/glossshift/` |
 | mdts | https://github.com/totto2727-org/mdts.git | `app/mdts/` |
 | nix-cache | https://github.com/totto2727-org/nix-cache.git | `app/nix-cache/` |
-| open-connector | https://github.com/totto2727-org/open-connector.git | `fork/app/open-connector/` |
 | oxlint-docs | https://github.com/totto2727-org/oxlint-docs.git | `app/oxlint-docs/` |
 | projektor | https://github.com/totto2727-org/projektor.git | `app/projektor/` |
 | llm | https://github.com/totto2727-org/llm.git | `fork/package/llm/` |

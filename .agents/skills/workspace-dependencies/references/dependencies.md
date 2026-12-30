@@ -2,7 +2,7 @@
 
 [dependencies.json](dependencies.json) contains the source evidence. Follow the [maintenance procedure](maintenance.md) to regenerate this diagram and table with the MoonBit script.
 
-50 repositories, 90 dependency pairs. Arrows point from the provider to the consumer. Solid arrows show pinned references that may need an update. Dotted arrows show relationships to verify or review.
+49 repositories, 89 dependency pairs. Arrows point from the provider to the consumer. Solid arrows show pinned references that may need an update. Dotted arrows show relationships to verify or review.
 
 ## Package, tool, and operational relationships
 
@@ -22,40 +22,39 @@ flowchart LR
     n11["effront"] --> n27["oxlint-docs"]
     n11["effront"] --> n22["projektor"]
     n16["flowdeck"] --> n3["nix"]
-    n41["gitignore-patterns"] --> n15["caseyard"]
-    n41["gitignore-patterns"] --> n45["cloudflare-os-starter"]
-    n41["gitignore-patterns"] --> n29["decision-kit"]
-    n41["gitignore-patterns"] --> n26["effect-http"]
-    n41["gitignore-patterns"] --> n38["effect-identify"]
-    n41["gitignore-patterns"] --> n40["effect-ui-plugins"]
-    n41["gitignore-patterns"] --> n11["effront"]
-    n41["gitignore-patterns"] --> n25["glossshift"]
-    n41["gitignore-patterns"] --> n7["infra"]
-    n41["gitignore-patterns"] --> n17["monorepo"]
-    n41["gitignore-patterns"] --> n21["nix-cache"]
-    n41["gitignore-patterns"] --> n9["oxlint"]
-    n41["gitignore-patterns"] --> n27["oxlint-docs"]
-    n41["gitignore-patterns"] --> n22["projektor"]
-    n41["gitignore-patterns"] --> n46["template-vite-plus-app"]
-    n41["gitignore-patterns"] --> n47["template-vite-plus-lib"]
-    n41["gitignore-patterns"] --> n35["tsukuyomi-wasm"]
+    n40["gitignore-patterns"] --> n15["caseyard"]
+    n40["gitignore-patterns"] --> n44["cloudflare-os-starter"]
+    n40["gitignore-patterns"] --> n29["decision-kit"]
+    n40["gitignore-patterns"] --> n26["effect-http"]
+    n40["gitignore-patterns"] --> n37["effect-identify"]
+    n40["gitignore-patterns"] --> n39["effect-ui-plugins"]
+    n40["gitignore-patterns"] --> n11["effront"]
+    n40["gitignore-patterns"] --> n25["glossshift"]
+    n40["gitignore-patterns"] --> n7["infra"]
+    n40["gitignore-patterns"] --> n17["monorepo"]
+    n40["gitignore-patterns"] --> n21["nix-cache"]
+    n40["gitignore-patterns"] --> n9["oxlint"]
+    n40["gitignore-patterns"] --> n27["oxlint-docs"]
+    n40["gitignore-patterns"] --> n22["projektor"]
+    n40["gitignore-patterns"] --> n45["template-vite-plus-app"]
+    n40["gitignore-patterns"] --> n46["template-vite-plus-lib"]
+    n40["gitignore-patterns"] --> n34["tsukuyomi-wasm"]
     n25["glossshift"] -.-> n16["flowdeck"]
     n25["glossshift"] --> n3["nix"]
     n2["llm"] --> n23["workgraph"]
     n18["moon-nix"] --> n8["serde"]
-    n18["moon-nix"] --> n49["template-moonbit-simple"]
-    n33["open-connector"] -.-> n3["nix"]
+    n18["moon-nix"] --> n48["template-moonbit-simple"]
     n31["opencode-sdk"] --> n19["agent-sdk"]
     n31["opencode-sdk"] --> n23["workgraph"]
     n9["oxlint"] --> n29["decision-kit"]
-    n9["oxlint"] --> n40["effect-ui-plugins"]
+    n9["oxlint"] --> n39["effect-ui-plugins"]
     n9["oxlint"] -.-> n27["oxlint-docs"]
-    n9["oxlint"] --> n35["tsukuyomi-wasm"]
+    n9["oxlint"] --> n34["tsukuyomi-wasm"]
     n8["serde"] --> n20["codex-sdk"]
     n8["serde"] --> n31["opencode-sdk"]
-    n34["tsukuyomi-lang"] -.-> n44["tsukuyomi-benchmarks"]
-    n34["tsukuyomi-lang"] -.-> n35["tsukuyomi-wasm"]
-    n35["tsukuyomi-wasm"] --> n34["tsukuyomi-lang"]
+    n33["tsukuyomi-lang"] -.-> n43["tsukuyomi-benchmarks"]
+    n33["tsukuyomi-lang"] -.-> n34["tsukuyomi-wasm"]
+    n34["tsukuyomi-wasm"] --> n33["tsukuyomi-lang"]
     n0["x"] --> n20["codex-sdk"]
     n0["x"] --> n23["workgraph"]
 ```
@@ -142,7 +141,6 @@ Shared CI dependencies appear only in the table and JSON. If a pair has more tha
 | `monorepo` | `x` | github-actions: verify | `.github/workflows/ci.yml`, `.github/workflows/publish.yml` |
 | `moon-nix` | `serde` | nix: pin | `flake.lock` |
 | `moon-nix` | `template-moonbit-simple` | nix: pin | `flake.lock` |
-| `open-connector` | `nix` | contract: review | `share/packages-scripts.nix` |
 | `opencode-sdk` | `agent-sdk` | mooncakes: pin | `moon.mod` |
 | `opencode-sdk` | `workgraph` | mooncakes: pin | `package/workgraph-opencode-cli/moon.mod` |
 | `oxlint` | `decision-kit` | npm: pin | `package.json` |
@@ -196,7 +194,6 @@ Evidence paths are relative to the consumer repository. See the JSON inventory f
 | `llm-profiles` | `package/llm-profiles` | mapped |
 | `opencode-sdk` | `package/agent-sdk/opencode-sdk` | mapped |
 | `agent-core-sdk` | `package/agent-sdk/agent-core-sdk` | mapped |
-| `open-connector` | `fork/app/open-connector` | mapped |
 | `tsukuyomi-lang` | `toolchain/tsukuyomi-lang` | mapped |
 | `tsukuyomi-wasm` | `toolchain/tsukuyomi-wasm` | mapped |
 | `alchemy-workerd` | `toolchain/alchemy-workerd` | mapped |
